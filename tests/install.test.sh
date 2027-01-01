@@ -225,7 +225,7 @@ if HOME="$home" "$REPO/install.sh" > /dev/null 2>&1; then
 else
     fail "install.sh succeeds"
 fi
-for file in .gitconfig .wezterm.lua .wezterm.local.lua .config/starship.toml .claude/CLAUDE.md .codex/AGENTS.md; do
+for file in .gitconfig .wezterm.lua .wezterm.local.lua .config/starship.toml; do
     assert_true "installs ~/$file" test -e "$home/$file"
 done
 

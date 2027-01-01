@@ -35,10 +35,6 @@ The tests run the installers against throwaway home directories, so they don't t
 
 ## Sections
 
-### [AI](./ai/README.md)
-
-AI coding guidelines symlinked to Codex and Claude config directories. Includes a shared `AGENTS.md` with coding principles and conventions applied across AI tools.
-
 ### [Git](./git/README.md)
 
 Git configuration with sensible defaults, global ignore patterns, and SSH commit signing. The installer generates a per-machine `~/.gitconfig` that includes the shared config, so identity and anything tools write stay out of version control.
